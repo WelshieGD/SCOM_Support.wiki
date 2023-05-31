@@ -13,3 +13,10 @@ For each sealed management pack where you want to specify an override, you shoul
 Sealed MP = Windows Server 2016 and above Operating Systems (Monitoring) MP
 Unsealed MP for overrides = Windows Server 2016 and above Operating Systems (Monitoring) - Overrides
 
+# Use Description
+When creatin an override make sure to include a description.
+E.g.
+* Date
+* Who made the change
+* The relevant Incident \ Service Request that generated the override request
+
