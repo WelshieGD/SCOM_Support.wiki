@@ -14,7 +14,10 @@ Sealed MP = Windows Server 2016 and above Operating Systems (Monitoring) MP
 Unsealed MP for overrides = Windows Server 2016 and above Operating Systems (Monitoring) - Overrides
 
 # Use Description
-When creatin an override make sure to include a description.
+When creating an override make sure to include a description.
+
+![Overrides Description](https://github.com/WelshieGD/SCOM_Support/blob/main/OverridesDescription.png)
+
 E.g.
 * Date
 * Who made the change
