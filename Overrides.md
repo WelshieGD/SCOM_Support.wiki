@@ -10,5 +10,6 @@ From Kevin Holman - [link](https://kevinholman.com/2008/11/11/cleaning-up-the-de
 # Overrides Management Pack
 For each sealed management pack where you want to specify an override, you should have a partner unsealed management pack. Have a naming convention and stick to it e.g. For the sealed MP, create a partner unsealed MP with the suffix - Overrides 
 
-If you have the Windows Server 2016 and above Operating Systems (Monitoring) MP and you want to save an override for that MP; then create a new unsealed MP called Windows Server 2016 and above Operating Systems (Monitoring) - Overrides
+Sealed MP = Windows Server 2016 and above Operating Systems (Monitoring) MP
+Unsealed MP for overrides = Windows Server 2016 and above Operating Systems (Monitoring) - Overrides
 
